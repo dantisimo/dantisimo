@@ -62,7 +62,7 @@ AI-powered waste management system using the **Gemini API**, developed during th
 
 ## 🌍 Languages
 
-🇲🇽 Spanish — Native &nbsp;|&nbsp; 🇬🇧 English — C1 &nbsp;|&nbsp; 🇩🇪 German — A2/B1 &nbsp;|&nbsp; 🇯🇵 Japanese — N5
+🇲🇽 Spanish — Native &nbsp;|&nbsp; 🇬🇧 English — C1 &nbsp;|&nbsp; 🇩🇪 German — B1 &nbsp;|&nbsp; 🇯🇵 Japanese — N5
 
 ---
 
