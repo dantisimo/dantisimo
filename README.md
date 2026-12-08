@@ -1,9 +1,9 @@
 # Hi, I'm Dante García 👋
 
-**Mechatronics Engineer** from Monterrey, México 🇲🇽 · Starting an **EU4M Erasmus Mundus MSc** @ Universidad de Oviedo 🇪🇸 & Hochschule Karlsruhe 🇩🇪 (Sept 2026)
+**Mechatronics Engineer** from Monterrey, México 🇲🇽 · Doing an **EU4M Erasmus Mundus MSc** @ Universidad de Oviedo 🇪🇸 & Hochschule Karlsruhe 🇩🇪 , graduating on 06/2028.
 
-I build things at the intersection of **robotics**, **embedded systems**, **Digital Twins**, and **AR/VR**. I thrive in international, multidisciplinary teams and am always looking for ways to apply technology to meaningful problems.
-*I seek a Masters and PhD to work in R&D and make meaningful contributions to society.*
+I develop projects at the intersection of **robotics**, **embedded systems**, **Digital Twins**, and **AR/VR**. I want to create tools to boost the human experience and its expression through technological innovations. I thrive in international, multidisciplinary teams and am always looking for ways to apply technology to meaningful problems.
+*I seek PhD to work in R&D and make meaningful contributions to society.*
 
 ---
 
